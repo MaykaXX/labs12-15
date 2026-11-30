@@ -12,7 +12,6 @@ public class Schedule implements SessionCollection {
 
     public void addHall(Hall h) { halls.add(h); }
 
-    /** Розгортає структуру в плоский список. Доступний лише ітераторам (пакет). */
     List<Session> flatten() {
         List<Session> result = new ArrayList<>();
         for (Hall h : halls) {

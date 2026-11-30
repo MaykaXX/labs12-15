@@ -3,7 +3,6 @@ package cinema.iterator;
 import java.util.ArrayList;
 import java.util.List;
 
-/** ConcreteIterator: лише сеанси конкретного фільму. */
 public class MovieIterator implements SessionIterator {
     private final List<Session> items = new ArrayList<>();
     private int position = 0;

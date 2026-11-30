@@ -1,6 +1,5 @@
 package cinema.visitor;
 
-/** Visitor: окремий метод для кожного типу позиції. */
 public interface OrderVisitor {
     void visitTicket(Ticket item);
     void visitDrink(Drink item);

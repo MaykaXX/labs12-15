@@ -1,6 +1,5 @@
 package cinema.visitor;
 
-/** ConcreteElement: 3D-окуляри. */
 public class Glasses3D implements OrderItem {
     private final double price;
 

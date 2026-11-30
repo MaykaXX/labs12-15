@@ -2,10 +2,7 @@ package cinema.visitor;
 
 import cinema.Log;
 
-/**
- * ConcreteVisitor: фіскальний чек.
- * Додається ОДНИМ класом, без змін у класах позицій.
- */
+
 public class FiscalReceiptVisitor implements OrderVisitor {
     private int lineNumber = 0;
     private double sum = 0;

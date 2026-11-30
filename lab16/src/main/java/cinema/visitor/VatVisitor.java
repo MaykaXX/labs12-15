@@ -2,7 +2,7 @@ package cinema.visitor;
 
 import cinema.Log;
 
-/** ConcreteVisitor: розрахунок ПДВ (ставки умовні й різні). */
+/** ConcreteVisitor: розрахунок ПДВ. */
 public class VatVisitor implements OrderVisitor {
     private double totalVat = 0;
 

@@ -24,12 +24,12 @@ public class HallEquipment {
         this.contrast = contrast;
     }
 
-    /** Створює знімок поточного стану. */
+
     public Snapshot save() {
         return new Snapshot(volume, equalizer, brightness, contrast);
     }
 
-    /** Відновлює стан зі знімка. */
+
     public void restore(Snapshot s) {
         volume = s.volume.clone();
         equalizer = s.equalizer.clone();
@@ -44,8 +44,7 @@ public class HallEquipment {
     }
 
     /**
-     * Memento: незмінний знімок. Усі поля й конструктор приватні,
-     * тому прочитати його може лише HallEquipment.
+     * Memento: незмінний знімок.
      */
     public static final class Snapshot {
         private final int[] volume;

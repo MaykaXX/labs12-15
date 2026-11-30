@@ -1,6 +1,5 @@
 package cinema.visitor;
 
-/** ConcreteElement: квиток. */
 public class Ticket implements OrderItem {
     private final String movie;
     private final double price;

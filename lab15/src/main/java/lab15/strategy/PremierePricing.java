@@ -2,7 +2,6 @@ package main.java.lab15.strategy;
 
 import main.java.lab15.Logger;
 
-/** Нове правило: додається одним класом, без змін в інших класах. */
 public class PremierePricing implements PricingStrategy {
     @Override
     public double calculatePrice(Screening screening) {

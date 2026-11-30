@@ -1,6 +1,5 @@
 package cinema.visitor;
 
-/** ConcreteElement: подарунковий сертифікат. */
 public class GiftCertificate implements OrderItem {
     private final double nominal;
 

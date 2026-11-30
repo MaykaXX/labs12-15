@@ -1,6 +1,5 @@
 package cinema.visitor;
 
-/** ConcreteElement: попкорн. */
 public class Popcorn implements OrderItem {
     private final String size;
     private final double price;

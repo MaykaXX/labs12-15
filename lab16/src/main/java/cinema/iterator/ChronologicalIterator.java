@@ -3,7 +3,6 @@ package cinema.iterator;
 import java.util.ArrayList;
 import java.util.List;
 
-/** ConcreteIterator: усі сеанси в хронологічному порядку з усіх зал. */
 public class ChronologicalIterator implements SessionIterator {
     private final List<Session> items;
     private int position = 0; // власна позиція кожного ітератора

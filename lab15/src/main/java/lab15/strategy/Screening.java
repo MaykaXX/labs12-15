@@ -2,7 +2,6 @@ package main.java.lab15.strategy;
 
 import main.java.lab15.Logger;
 
-/** Context: сеанс зберігає правило ціноутворення, яке можна змінити в будь-який момент. */
 public class Screening {
     private final String title;
     private final double basePrice;

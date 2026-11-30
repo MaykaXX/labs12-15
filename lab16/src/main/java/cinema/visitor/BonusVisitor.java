@@ -2,7 +2,6 @@ package cinema.visitor;
 
 import cinema.Log;
 
-/** ConcreteVisitor: нарахування бонусів (сертифікат і окуляри бонусів не дають). */
 public class BonusVisitor implements OrderVisitor {
     private double totalBonus = 0;
 

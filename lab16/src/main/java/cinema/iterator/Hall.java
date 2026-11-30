@@ -3,7 +3,6 @@ package cinema.iterator;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Зала, в якій розклад зберігається по днях. */
 public class Hall {
     private final String name;
     private final List<Day> days = new ArrayList<>();

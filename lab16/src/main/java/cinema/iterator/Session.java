@@ -22,7 +22,6 @@ public class Session {
     public String getTime() { return time; }
     public int getFreeSeats() { return freeSeats; }
 
-    /** Ключ для хронологічного порівняння. */
     public String getSortKey() { return date + " " + time; }
 
     @Override

@@ -3,7 +3,6 @@ package cinema.iterator;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Розклад зали на один день. */
 public class Day {
     private final String date;
     private final List<Session> sessions = new ArrayList<>();

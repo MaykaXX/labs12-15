@@ -1,6 +1,5 @@
 package cinema.visitor;
 
-/** ConcreteElement: напій. */
 public class Drink implements OrderItem {
     private final String title;
     private final double price;

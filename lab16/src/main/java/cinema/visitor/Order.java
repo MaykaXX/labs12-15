@@ -3,7 +3,6 @@ package cinema.visitor;
 import java.util.ArrayList;
 import java.util.List;
 
-/** ObjectStructure: замовлення, що містить позиції різних типів. */
 public class Order {
     private final String number;
     private final List<OrderItem> items = new ArrayList<>();
